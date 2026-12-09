@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MicroPrep · Microeconomics Test Trainer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">μ</div>
+        <div>
+          <div class="brand-name">MicroPrep</div>
+          <div class="brand-sub">Microeconomics trainer</div>
+        </div>
+      </div>
+      <nav class="nav" id="nav">
+        <a data-view="home"><span class="ni">🏠</span><span>Dashboard</span></a>
+        <a data-view="patterns"><span class="ni">💡</span><span>Patterns</span></a>
+        <a data-view="mock"><span class="ni">📝</span><span>Official Mock Tests</span></a>
+        <a data-view="seminar"><span class="ni">🎓</span><span>Seminar Questions</span></a>
+        <a data-view="bypattern"><span class="ni">🗂️</span><span>Questions by Pattern</span></a>
+        <a data-view="mistakes"><span class="ni">🎯</span><span>Mistakes</span><span class="badge" id="mistakeBadge"></span></a>
+      </nav>
+      <div class="sidebar-foot">
+        <button class="ghost small" id="themeBtn" title="Toggle light/dark">🌓 Theme</button>
+        <button class="ghost small" id="resetBtn" title="Erase all progress">↺ Reset</button>
+      </div>
+    </aside>
+    <main class="main" id="main"></main>
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script src="patterns.js"></script>
+  <script src="data-mock.js"></script>
+  <script src="data-seminar.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
