@@ -1,15 +1,13 @@
 # MicroPrep: Microeconomics Test Trainer
 
-A study app for a microeconomics multiple-choice test. It runs in the browser, needs no build step, and works offline.
+A study app for a microeconomics multiple-choice test, with patterns to memorize, official mock test questions, seminar questions and mistake review.
 
-## Features
-- **Patterns:** 19 short rules with memory hooks and common traps
-- **Official mock tests:** 100 questions with instant-feedback and exam modes
-- **Seminar questions:** 92 questions, all solved
-- **Questions by pattern:** every question grouped under the pattern it uses
-- **Mistakes:** wrong answers are saved with the pattern explained, and clear after 2 correct answers in a row
-- Questions and answer options are shuffled every time
-- Keyboard shortcuts (A–E / 1–5, Enter), light/dark theme, mobile layout
+## How to open it
 
-## Run
-Open `app/index.html` in any browser. Progress is saved in `localStorage`.
+1. Click the green **Code** button above, then **Download ZIP**.
+2. Unzip the file.
+3. Open the `app` folder and double-click **`index.html`**.
+
+It opens in your browser. You don't need to install anything and it works offline. Your progress is saved in the browser.
+
+Prefer git? Run `git clone https://github.com/proxy76/microecon-app.git` and open `app/index.html`.
